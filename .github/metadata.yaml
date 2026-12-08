@@ -1,6 +1,0 @@
-description: "Shared root namespace for IEC specifications."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: IEC
-class: standard
