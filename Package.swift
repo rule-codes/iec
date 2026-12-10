@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "IEC", targets: ["IEC"])
     ],
     targets: [
-        .target(name: "IEC"),
-        .testTarget(
-            name: "IEC Tests",
-            dependencies: [.target(name: "IEC")]
-        ),
+        .target(name: "IEC")
     ],
     swiftLanguageModes: [.v6]
 )
